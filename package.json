@@ -1,0 +1,13 @@
+{
+  "name": "ai-webdev-lab-exp7",
+  "version": "1.0.0",
+  "description": "Experiment 7 Node.js",
+  "main": "routeserver.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "Suryaa",
+  "license": "ISC"
+}
